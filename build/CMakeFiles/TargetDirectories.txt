@@ -1,0 +1,2 @@
+/home/xiaoxiao/ArmorDetector/build/CMakeFiles/edit_cache.dir
+/home/xiaoxiao/ArmorDetector/build/CMakeFiles/rebuild_cache.dir
